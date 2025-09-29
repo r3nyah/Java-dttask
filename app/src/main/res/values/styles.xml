@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Widget.NumberPicker.Custom" parent="@android:style/Widget.NumberPicker">
+        <item name="android:textColor">#00FF95</item>
+        <item name="android:textSize">28sp</item>
+    </style>
+</resources>
